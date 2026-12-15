@@ -23,6 +23,7 @@ leetcode and gfg codes
 | [1552-magnetic-force-between-two-balls](https://github.com/Saumya-1008/leetcode/tree/master/1552-magnetic-force-between-two-balls) |
 | [1612-avoid-flood-in-the-city](https://github.com/Saumya-1008/leetcode/tree/master/1612-avoid-flood-in-the-city) |
 | [1760-minimum-limit-of-balls-in-a-bag](https://github.com/Saumya-1008/leetcode/tree/master/1760-minimum-limit-of-balls-in-a-bag) |
+| [1992-find-all-groups-of-farmland](https://github.com/Saumya-1008/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saumya-1008/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/Saumya-1008/leetcode/tree/master/2137-final-value-of-variable-after-performing-operations) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Saumya-1008/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
@@ -202,9 +203,18 @@ leetcode and gfg codes
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Saumya-1008/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [3327-check-if-dfs-strings-are-palindromes](https://github.com/Saumya-1008/leetcode/tree/master/3327-check-if-dfs-strings-are-palindromes) |
 ## Hash Function
 |  |
 | ------- |
 | [3327-check-if-dfs-strings-are-palindromes](https://github.com/Saumya-1008/leetcode/tree/master/3327-check-if-dfs-strings-are-palindromes) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Saumya-1008/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Matrix
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/Saumya-1008/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
