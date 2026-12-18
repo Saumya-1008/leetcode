@@ -29,6 +29,7 @@ leetcode and gfg codes
 | [2149-rearrange-array-elements-by-sign](https://github.com/Saumya-1008/leetcode/tree/main/2149-rearrange-array-elements-by-sign/) | Medium |
 | [3327-check-if-dfs-strings-are-palindromes](https://github.com/Saumya-1008/leetcode/tree/master/3327-check-if-dfs-strings-are-palindromes) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Saumya-1008/leetcode/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saumya-1008/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -92,6 +93,7 @@ leetcode and gfg codes
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Saumya-1008/leetcode/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Saumya-1008/leetcode/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3233-maximize-the-number-of-partitions-after-operations](https://github.com/Saumya-1008/leetcode/tree/master/3233-maximize-the-number-of-partitions-after-operations) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saumya-1008/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Concurrency
 |  |
 | ------- |
@@ -187,6 +189,7 @@ leetcode and gfg codes
 | [1004-max-consecutive-ones-iii](https://github.com/Saumya-1008/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Saumya-1008/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Saumya-1008/leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saumya-1008/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Union-Find
 |  |
 | ------- |
@@ -217,4 +220,8 @@ leetcode and gfg codes
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/Saumya-1008/leetcode/tree/master/1992-find-all-groups-of-farmland) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Saumya-1008/leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
