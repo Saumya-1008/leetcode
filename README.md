@@ -66,6 +66,7 @@ leetcode and gfg codes
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Saumya-1008/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/Saumya-1008/leetcode/tree/master/0006-zigzag-conversion) |
+| [0022-generate-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/0022-generate-parentheses) |
 | [0087-scramble-string](https://github.com/Saumya-1008/leetcode/tree/master/0087-scramble-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1353-find-resultant-array-after-removing-anagrams](https://github.com/Saumya-1008/leetcode/tree/master/1353-find-resultant-array-after-removing-anagrams) |
@@ -86,6 +87,7 @@ leetcode and gfg codes
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/Saumya-1008/leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0087-scramble-string](https://github.com/Saumya-1008/leetcode/tree/master/0087-scramble-string) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Saumya-1008/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -180,6 +182,7 @@ leetcode and gfg codes
 ## Bracket Sequences
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/0022-generate-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Prefix Sum
@@ -197,6 +200,7 @@ leetcode and gfg codes
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Saumya-1008/leetcode/tree/master/0022-generate-parentheses) |
 | [0078-subsets](https://github.com/Saumya-1008/leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/Saumya-1008/leetcode/tree/master/0089-gray-code) |
 ## Tree
